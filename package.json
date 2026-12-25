@@ -1,0 +1,36 @@
+{
+  "name": "flowdesk-operations",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Role-aware industrial operations ticket workflow demo",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev:api": "node --watch server/index.js",
+    "dev:web": "ng serve --proxy-config proxy.conf.json --port 4200",
+    "build": "ng build --configuration production",
+    "test": "node --test tests/*.test.js",
+    "test:smoke": "node tests/production-smoke.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@angular/common": "19.2.25",
+    "@angular/compiler": "19.2.25",
+    "@angular/core": "19.2.25",
+    "@angular/forms": "19.2.25",
+    "@angular/platform-browser": "19.2.25",
+    "express": "5.1.0",
+    "mongoose": "8.18.0",
+    "rxjs": "7.8.2",
+    "tslib": "2.8.1",
+    "zone.js": "0.15.1"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "19.2.25",
+    "@angular/cli": "19.2.25",
+    "@angular/compiler-cli": "19.2.25",
+    "typescript": "5.8.3"
+  }
+}
